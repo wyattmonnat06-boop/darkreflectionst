@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Mini Gorilla Tag Map</title>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene embedded vr-mode-ui="enabled: true">
+      
+      <!-- Floor -->
+      <a-plane rotation="-90 0 0" width="20" height="20" color="#4CAF50"></a-plane>
+
+      <!-- Walls -->
+      <a-box position="-10 1 0" width="1" height="3" depth="20" color="#888"></a-box>
+      <a-box position="10 1 0" width="1" height="3" depth="20" color="#888"></a-box>
+      <a-box position="0 1 -10" width="20" height="3" depth="1" color="#888"></a-box>
+      <a-box position="0 1 10" width="20" height="3" depth="1" color="#888"></a-box>
+
+      <!-- Camera for movement -->
+      <a-camera position="0 1.6 5" wasd-controls look-controls></a-camera>
+
+      <!-- Sky -->
+      <a-sky color="#87CEEB"></a-sky>
+
+    </a-scene>
+  </body>
+</html>
